@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Schedule | Nextgen Hoops</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body id="bk-body">
+  <nav class="navbar navbar-expand-lg bk-navbar sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Nextgen Hoops</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#bkNav" aria-controls="bkNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="bkNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" aria-current="page" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="teams.html">Teams</a></li>
+          <li class="nav-item"><a class="nav-link" href="players.html">Players</a></li>
+          <li class="nav-item"><a class="nav-link active" href="schedule.html">Schedule</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="bkDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">More</a>
+            <ul class="dropdown-menu" aria-labelledby="bkDropdown">
+              <li><a class="dropdown-item" href="results.html">Results</a></li>
+              <li><a class="dropdown-item" href="gallery.html">Gallery</a></li>
+              <li><a class="dropdown-item" href="news.html">News</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <a class="btn bk-primary-btn ms-lg-3" href="shop.html">Buy Tickets</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="bk-section bk-banner">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center flex-wrap">
+        <div>
+          <h1 class="fw-bold">Schedule</h1>
+          <p class="mb-2">Fixtures, venues, and tabs by season.</p>
+          <div class="bk-breadcrumb">Home / Schedule</div>
+          <div class="mt-2">Active season: <span class="bk-pill bk-pill-success" id="bk-active-season">S2025</span></div>
+        </div>
+        <img src="images/hero-graphic.svg" class="img-fluid bk-illustration" alt="Schedule graphic">
+      </div>
+    </div>
+  </section>
+
+  <section class="bk-section">
+    <div class="container">
+      <ul class="nav nav-pills bk-tabs mb-3" id="bkScheduleTabs" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="s2025-tab" data-bs-toggle="tab" data-bs-target="#s2025" type="button" role="tab" aria-controls="s2025" aria-selected="true">Season 2025</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="s2024-tab" data-bs-toggle="tab" data-bs-target="#s2024" type="button" role="tab" aria-controls="s2024" aria-selected="false">Season 2024</button>
+        </li>
+      </ul>
+      <div class="tab-content">
+        <div class="tab-pane fade show active" id="s2025" role="tabpanel" aria-labelledby="s2025-tab">
+          <div class="bk-table table-responsive">
+            <table class="table mb-0 align-middle">
+              <thead>
+                <tr>
+                  <th>Match</th>
+                  <th>Date</th>
+                  <th>Venue</th>
+                  <th>Tickets</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Nextgen vs Tirana Eagles</td>
+                  <td>Feb 12, 2026</td>
+                  <td>Pallati i Sportit, Tirana</td>
+                  <td><a class="bk-outline-btn btn-sm" href="shop.html">Buy</a></td>
+                </tr>
+                <tr>
+                  <td>Nextgen at Vlora Waves</td>
+                  <td>Feb 20, 2026</td>
+                  <td>Flamurtari Arena, Vlora</td>
+                  <td><span class="bk-pill bk-pill-warning">Coming soon</span></td>
+                </tr>
+                <tr>
+                  <td>Nextgen vs Prishtina Sparks</td>
+                  <td>Mar 5, 2026</td>
+                  <td>Pallati i Sportit, Tirana</td>
+                  <td><a class="bk-outline-btn btn-sm" href="shop.html">Buy</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="tab-pane fade" id="s2024" role="tabpanel" aria-labelledby="s2024-tab">
+          <div class="bk-table table-responsive">
+            <table class="table mb-0 align-middle">
+              <thead>
+                <tr>
+                  <th>Match</th>
+                  <th>Date</th>
+                  <th>Venue</th>
+                  <th>Replay</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Nextgen vs Durres Dolphins</td>
+                  <td>Nov 18, 2025</td>
+                  <td>Durres Arena</td>
+                  <td><span class="bk-pill bk-pill-success">Available</span></td>
+                </tr>
+                <tr>
+                  <td>Nextgen at Skanderbeg Knights</td>
+                  <td>Dec 2, 2025</td>
+                  <td>Korça Court</td>
+                  <td><span class="bk-pill bk-pill-success">Available</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bk-section bk-gradient">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-8">
+          <h3 class="fw-bold">Group bookings for companies</h3>
+          <p class="mb-0">Secure blocks of seats, add halftime activations, and run giveaways.</p>
+        </div>
+        <div class="col-lg-4 text-lg-end">
+          <a class="bk-primary-btn" href="contact.html">Plan a night</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bk-footer mt-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <h5 class="fw-bold">Nextgen Hoops</h5>
+          <p>Albania’s bridge between hoopers, fans, and companies. Training, data, and community with a green-and-gold heartbeat.</p>
+        </div>
+        <div class="col-md-4">
+          <h6 class="fw-bold">Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="about.html">About</a></li>
+            <li><a href="players.html">Players</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="news.html">News</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h6 class="fw-bold">Connect</h6>
+          <p>Email: hello@nextgenhoops.al</p>
+          <div class="d-flex gap-2 bk-social">
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-4 small">© 2026 Nextgen Hoops. Crafted with hustle in Tirana.</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="scripts/main.js"></script>
+</body>
+</html>
