@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Players | Nextgen Hoops</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body id="bk-body">
+  <nav class="navbar navbar-expand-lg bk-navbar sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Nextgen Hoops</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#bkNav" aria-controls="bkNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="bkNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" aria-current="page" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="teams.html">Teams</a></li>
+          <li class="nav-item"><a class="nav-link active" href="players.html">Players</a></li>
+          <li class="nav-item"><a class="nav-link" href="schedule.html">Schedule</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="bkDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">More</a>
+            <ul class="dropdown-menu" aria-labelledby="bkDropdown">
+              <li><a class="dropdown-item" href="results.html">Results</a></li>
+              <li><a class="dropdown-item" href="gallery.html">Gallery</a></li>
+              <li><a class="dropdown-item" href="news.html">News</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <a class="btn bk-primary-btn ms-lg-3" href="shop.html">Buy Tickets</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="bk-section bk-banner">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center flex-wrap">
+        <div>
+          <h1 class="fw-bold">Players</h1>
+          <p class="mb-2">Filter by position and discover the hive.</p>
+          <div class="bk-breadcrumb">Home / Players</div>
+        </div>
+        <img src="images/training-drills.svg" class="img-fluid bk-illustration" alt="Players graphic">
+      </div>
+    </div>
+  </section>
+
+  <section class="bk-section">
+    <div class="container">
+      <div class="d-flex flex-wrap align-items-center justify-content-between mb-3">
+        <h2 class="bk-section-title mb-0">Filter by role</h2>
+        <div class="btn-group" role="group">
+          <button class="btn bk-outline-btn active" data-bk-position="all">All</button>
+          <button class="btn bk-outline-btn" data-bk-position="guard">Guards</button>
+          <button class="btn bk-outline-btn" data-bk-position="wing">Wings</button>
+          <button class="btn bk-outline-btn" data-bk-position="big">Bigs</button>
+        </div>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4" data-bk-player="guard">
+          <div class="bk-card h-100 p-4">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <h5 class="mb-0">Elira T.</h5>
+              <span class="bk-pill bk-pill-success">PG</span>
+            </div>
+            <p>Floor general, elite change of pace. Leads league in assist ratio.</p>
+            <ul>
+              <li>PPG: 14.2</li>
+              <li>APG: 8.1</li>
+              <li>3PT: 41%</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-4" data-bk-player="wing">
+          <div class="bk-card h-100 p-4">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <h5 class="mb-0">Ardin G.</h5>
+              <span class="bk-pill bk-pill-warning">SG/SF</span>
+            </div>
+            <p>Two-way stopper with a smooth pull-up. Guards 1-4.</p>
+            <ul>
+              <li>PPG: 17.0</li>
+              <li>SPG: 2.3</li>
+              <li>WS: +8.4</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-4" data-bk-player="big">
+          <div class="bk-card h-100 p-4">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <h5 class="mb-0">Drita K.</h5>
+              <span class="bk-pill bk-pill-success">C</span>
+            </div>
+            <p>Anchor in the paint. Screens, rim runs, and commands the glass.</p>
+            <ul>
+              <li>PPG: 12.6</li>
+              <li>RPG: 11.4</li>
+              <li>BLK: 2.1</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-4" data-bk-player="guard">
+          <div class="bk-card h-100 p-4">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <h5 class="mb-0">Kleo V.</h5>
+              <span class="bk-pill bk-pill-warning">SG</span>
+            </div>
+            <p>Microwave scorer, loves the corner three and baseline cuts.</p>
+            <ul>
+              <li>PPG: 15.4</li>
+              <li>TS%: 61%</li>
+              <li>Plus/Minus: +7.1</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-4" data-bk-player="wing">
+          <div class="bk-card h-100 p-4">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <h5 class="mb-0">Noel P.</h5>
+              <span class="bk-pill bk-pill-success">SF</span>
+            </div>
+            <p>Slasher with bounce. Leads fast-break points and deflections.</p>
+            <ul>
+              <li>PPG: 13.9</li>
+              <li>RPG: 6.2</li>
+              <li>Defl: 3.4</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-4" data-bk-player="big">
+          <div class="bk-card h-100 p-4">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <h5 class="mb-0">Sara L.</h5>
+              <span class="bk-pill bk-pill-warning">PF</span>
+            </div>
+            <p>Pick-and-pop threat with timing as a weak-side helper.</p>
+            <ul>
+              <li>PPG: 11.7</li>
+              <li>RPG: 7.8</li>
+              <li>3PT: 37%</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bk-section bk-gradient">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-8">
+          <h3 class="fw-bold">Need a player profile deck?</h3>
+          <p class="mb-0">We build media kits and analytics one-pagers for scouts and partners.</p>
+        </div>
+        <div class="col-lg-4 text-lg-end">
+          <a class="bk-primary-btn" href="contact.html">Request scouting pack</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bk-footer mt-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <h5 class="fw-bold">Nextgen Hoops</h5>
+          <p>Albania’s bridge between hoopers, fans, and companies. Training, data, and community with a green-and-gold heartbeat.</p>
+        </div>
+        <div class="col-md-4">
+          <h6 class="fw-bold">Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="about.html">About</a></li>
+            <li><a href="players.html">Players</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="news.html">News</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h6 class="fw-bold">Connect</h6>
+          <p>Email: hello@nextgenhoops.al</p>
+          <div class="d-flex gap-2 bk-social">
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-4 small">© 2026 Nextgen Hoops. Crafted with hustle in Tirana.</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="scripts/main.js"></script>
+</body>
+</html>
